@@ -1,0 +1,28 @@
+[versions]
+kotlin = "2.3.0"
+shadow = "9.3.1"
+kotlinx = "1.10.0-RC"
+runhytale = "1.0.1"
+mixin = "0.16.5+mixin.0.8.7"
+mixin-extras = "0.5.0"
+asm = "9.9"
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }
+runhytale = { id = "io.moonlightdevelopment.runhytale", version.ref = "runhytale" }
+
+[libraries]
+serialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx" }
+mixin = { module = "net.fabricmc:sponge-mixin", version.ref = "mixin" }
+mixin-extras = { module = "io.github.llamalad7:mixinextras-fabric", version.ref = "mixin-extras" }
+asm = { module = "org.ow2.asm:asm", version.ref = "asm" }
+asm-commons = { module = "org.ow2.asm:asm-commons", version.ref = "asm" }
+asm-tree = { module = "org.ow2.asm:asm-tree", version.ref = "asm" }
+asm-util = { module = "org.ow2.asm:asm-util", version.ref = "asm" }
+asm-analysis = { module = "org.ow2.asm:asm-analysis", version.ref = "asm" }
+
+[bundles]
+mixin = ["mixin", "mixin-extras"]
+asm = ["asm", "asm-commons", "asm-tree", "asm-util", "asm-analysis"]
